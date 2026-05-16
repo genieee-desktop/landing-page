@@ -1,0 +1,22 @@
+/* Initial hidden state for scroll-reveal elements */
+.reveal,
+.reveal-delay-1,
+.reveal-delay-2,
+.reveal-delay-3,
+.reveal-delay-4 {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+/* Revealed state */
+.is-revealed {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition: opacity var(--duration-slow) var(--ease-out),
+              transform var(--duration-slow) var(--ease-out);
+}
+
+.reveal-delay-1.is-revealed { transition-delay: 0.15s; }
+.reveal-delay-2.is-revealed { transition-delay: 0.30s; }
+.reveal-delay-3.is-revealed { transition-delay: 0.45s; }
+.reveal-delay-4.is-revealed { transition-delay: 0.60s; }

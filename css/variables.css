@@ -1,0 +1,45 @@
+:root {
+  /* Colors */
+  --color-bg:           #FAF8F5;
+  --color-surface:      #F2EDE6;
+  --color-ink:          #1A1714;
+  --color-ink-muted:    #6B6560;
+  --color-accent:       #C4714A;
+  --color-accent-light: #F0D9CC;
+  --color-border:       #E2DBD4;
+  --color-white:        #FFFFFF;
+
+  /* Typography */
+  --font-display:    'Playfair Display', Georgia, serif;
+  --font-heading-ko: 'Noto Serif KR', 'Apple SD Gothic Neo', serif;
+  --font-body:       'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+
+  /* Type scale */
+  --text-xs:   clamp(0.75rem,  1.2vw, 0.875rem);
+  --text-sm:   clamp(0.875rem, 1.5vw, 1rem);
+  --text-base: clamp(1rem,     1.8vw, 1.125rem);
+  --text-lg:   clamp(1.125rem, 2vw,   1.375rem);
+  --text-xl:   clamp(1.375rem, 2.5vw, 1.75rem);
+  --text-2xl:  clamp(1.75rem,  3.5vw, 2.5rem);
+  --text-3xl:  clamp(2.5rem,   6vw,   5rem);
+  --text-hero: clamp(6rem,     14vw,  14rem);
+
+  /* Spacing */
+  --space-xs:  0.5rem;
+  --space-sm:  1rem;
+  --space-md:  2rem;
+  --space-lg:  4rem;
+  --space-xl:  8rem;
+  --space-2xl: 14rem;
+
+  /* Layout */
+  --content-width:  1200px;
+  --content-narrow: 720px;
+
+  /* Transitions */
+  --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+  --duration-fast: 200ms;
+  --duration-base: 400ms;
+  --duration-slow: 700ms;
+}
