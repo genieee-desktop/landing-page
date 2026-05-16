@@ -11,7 +11,6 @@ body {
 .section-label {
   display: inline-block;
   font-family: var(--font-display);
-  font-style: italic;
   font-size: var(--text-xs);
   color: var(--color-accent);
   letter-spacing: 0.12em;
@@ -62,11 +61,10 @@ body {
 .hero__name-en {
   display: block;
   font-family: var(--font-display);
-  font-style: italic;
   font-size: clamp(1rem, 2.5vw, 1.75rem);
-  font-weight: 400;
+  font-weight: 300;
   color: var(--color-ink-muted);
-  letter-spacing: 0.01em;
+  letter-spacing: 0.08em;
   margin-top: 0.25rem;
 }
 
@@ -127,8 +125,8 @@ body {
 .service-card__number {
   display: block;
   font-family: var(--font-display);
-  font-style: italic;
   font-size: var(--text-lg);
+  font-weight: 300;
   color: var(--color-accent);
   margin-bottom: 1rem;
 }
@@ -209,10 +207,10 @@ body {
 .newsletter__heading-en {
   display: block;
   font-family: var(--font-display);
-  font-style: italic;
   font-size: var(--text-xl);
-  font-weight: 400;
+  font-weight: 300;
   color: var(--color-accent);
+  letter-spacing: 0.04em;
 }
 
 .newsletter__desc {

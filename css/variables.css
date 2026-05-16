@@ -10,9 +10,9 @@
   --color-white:        #FFFFFF;
 
   /* Typography */
-  --font-display:    'Playfair Display', Georgia, serif;
-  --font-heading-ko: 'Noto Serif KR', 'Apple SD Gothic Neo', serif;
-  --font-body:       'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+  --font-display:    'NEXON Lv2 Gothic', 'Apple SD Gothic Neo', sans-serif;
+  --font-heading-ko: 'NEXON Lv2 Gothic', 'Apple SD Gothic Neo', sans-serif;
+  --font-body:       'NEXON Lv2 Gothic', 'Apple SD Gothic Neo', sans-serif;
 
   /* Type scale */
   --text-xs:   clamp(0.75rem,  1.2vw, 0.875rem);

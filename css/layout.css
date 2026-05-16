@@ -107,7 +107,7 @@
 .hero__deco-mark {
   font-family: var(--font-display);
   font-size: clamp(12rem, 20vw, 20rem);
-  font-style: italic;
+  font-weight: 700;
   color: var(--color-accent-light);
   line-height: 1;
   user-select: none;
@@ -142,8 +142,8 @@
 
 .hero__scroll-label {
   font-family: var(--font-display);
-  font-style: italic;
   font-size: 0.7rem;
+  font-weight: 300;
   color: var(--color-ink-muted);
   letter-spacing: 0.1em;
   writing-mode: vertical-rl;
